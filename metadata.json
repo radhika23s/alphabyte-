@@ -1,0 +1,7 @@
+{
+  "name": "UCEF - Unified Campus Events Fabric",
+  "description": "A participation intelligence system designed to manage the full lifecycle of campus events, track reliable attendance, and maintain longitudinal participation profiles for students.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
